@@ -9,13 +9,13 @@ The application source code lives in a separate private repository — only the 
 ## Latest release
 
 <!-- LATEST:START -->
-### v3.48.5
+### v3.50.0
 
-<a href="https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.48.5/intranet-mobile-v3.48.5-release.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20APK-v3.48.5-2E6B3E?style=for-the-badge&logo=android&logoColor=white" alt="Download v3.48.5 APK">
+<a href="https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.50.0/intranet-mobile-v3.50.0-release.apk">
+  <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20APK-v3.50.0-2E6B3E?style=for-the-badge&logo=android&logoColor=white" alt="Download v3.50.0 APK">
 </a>
 
-**116 MB** · Android (min SDK 21) · [Release notes](https://github.com/naihospitality/intranet-mobile-releases/releases/tag/v3.48.5)
+**117 MB** · Android (min SDK 21) · [Release notes](https://github.com/naihospitality/intranet-mobile-releases/releases/tag/v3.50.0)
 <!-- LATEST:END -->
 
 ---
@@ -34,7 +34,8 @@ The application source code lives in a separate private repository — only the 
 <!-- TABLE:START -->
 | Version | Date | Download |
 |---|---|---|
-| **v3.48.5** (latest) | 2026-12-08 | [APK](https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.48.5/intranet-mobile-v3.48.5-release.apk) |
+| **v3.50.0** (latest) | 2026-12-08 | [APK](https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.50.0/intranet-mobile-v3.50.0-release.apk) |
+| **v3.48.5** | 2026-12-08 | [APK](https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.48.5/intranet-mobile-v3.48.5-release.apk) |
 | **v3.48.4** | 2026-12-07 | [APK](https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.48.4/intranet-mobile-v3.48.4-release.apk) |
 | **v3.48.3** | 2026-12-07 | [APK](https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.48.3/intranet-mobile-v3.48.3-release.apk) |
 | **v3.48.2** | 2026-12-06 | [APK](https://github.com/naihospitality/intranet-mobile-releases/releases/download/v3.48.2/intranet-mobile-v3.48.2-release.apk) |
